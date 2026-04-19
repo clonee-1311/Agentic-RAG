@@ -1,0 +1,14 @@
+# Core dependencies — all available in standard Python environments
+scikit-learn>=1.0.0
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Optional — improves embedding quality significantly (recommended for production)
+# sentence-transformers>=2.2.0   # requires torch; see README for installation
+
+# Optional — better ROUGE scoring for evaluation
+# rouge-score>=0.1.2
+
+# No LangChain agents used.
+# No external API keys required.
+# Fully reproducible offline.
